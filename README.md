@@ -29,7 +29,7 @@ A Python-based weather forecasting application that fetches current weather cond
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/Priy ansh24977/python-weather-forecast.git
+git clone https://github.com/Prathvii01/python-weather-forecast
 ```
 
 Replace the repository URL above with your actual GitHub URL if needed.
