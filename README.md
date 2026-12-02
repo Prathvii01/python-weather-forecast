@@ -71,4 +71,4 @@ python main.py
 
 ## Author
 
-Priyansh Dwivedi
+Prathviraj Singh Ranawat
